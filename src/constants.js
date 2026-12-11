@@ -24,12 +24,16 @@ import figmaLogo from "./assets/tech_logo/figma.png";
 import netlifyLogo from "./assets/tech_logo/netlify.png";
 import vercelLogo from "./assets/tech_logo/vercel.png";
 import NPMlogo from "./assets/tech_logo/NPMlogo.png";
-import Render from "./assets/tech_logo/Render.png"
-import ChatGPT from "./assets/tech_logo/ChatGPT.png"
-
-
-
-
+import Render from "./assets/tech_logo/Render.png";
+import chatGPTLogo from "./assets/tech_logo/chatgpt.png";
+import nodejsLogo from "./assets/tech_logo/nodejs.png";
+import expressLogo from "./assets/tech_logo/express.png";
+import mongodbLogo from "./assets/tech_logo/mongodb.png";
+import mongooseLogo from "./assets/tech_logo/mongoose.png";
+import googleGeminiLogo from "./assets/tech_logo/googlegemini.png";
+import githubCopilotLogo from "./assets/tech_logo/githubcopilot.png";
+import microsoftCopilotLogo from "./assets/tech_logo/microsoftcopilot.png";
+import cursorLogo from "./assets/tech_logo/cursor.png";
 
 // Education Section Logo's
 
@@ -62,10 +66,10 @@ export const SkillsInfo = [
   {
     title: "Backend",
     skills: [
-      { name: "Node.js", logo: htmlLogo },
-      { name: "Express.js", logo: cssLogo },
-      { name: "MongoDB", logo: javascriptLogo },
-      { name: "Mongoose", logo: reactjsLogo },
+      { name: "Node.js", logo: nodejsLogo },
+      { name: "Express.js", logo: expressLogo },
+      { name: "MongoDB", logo: mongodbLogo },
+      { name: "Mongoose", logo: mongooseLogo },
       { name: "REST APIs", logo: reduxLogo },
       { name: "JWT Auth", logo: tailwindcssLogo },
     ],
@@ -87,14 +91,14 @@ export const SkillsInfo = [
       { name: "Render", logo: Render },
     ],
   },
-   {
+  {
     title: "AI Tools",
     skills: [
-      { name: "ChatGPT", logo: ChatGPT },
-      { name: "Google Gemini", logo: githubLogo },
-      { name: "GitHub Copilot", logo: vscodeLogo },
-      { name: "Microsoft Copilot", logo: postmanLogo },
-      { name: "Cursor AI", logo: vercelLogo },
+      { name: "ChatGPT", logo: chatGPTLogo },
+      { name: "Google Gemini", logo: googleGeminiLogo },
+      { name: "GitHub Copilot", logo: githubCopilotLogo },
+      { name: "Microsoft Copilot", logo: microsoftCopilotLogo },
+      { name: "Cursor AI", logo: cursorLogo },
     ],
   },
 ];
@@ -143,7 +147,7 @@ export const projects = [
     webapp: "https://taskforge-frontend-jyqq.onrender.com/",
   },
   {
-    id: 0,
+    id: 1,
     title: "TechSpace — Tech E-Commerce Web App",
     description:
       "A modern and fully responsive Tech E-Commerce Web Application built using React, Firebase, and Tailwind CSS. This project delivers a smooth shopping experience where users can explore products, manage their cart, and interact with a dynamic, real-time interface.",
@@ -160,7 +164,7 @@ export const projects = [
     webapp: "https://tech-ecommerce-51939.web.app/",
   },
   {
-    id: 1,
+    id: 2,
     title: "Food Delivery Cart Web App",
     description:
       "A responsive food ordering web app built with HTML, CSS, and JavaScript. Users can browse items, manage cart, and see real-time price updates.",
@@ -177,7 +181,7 @@ export const projects = [
     webapp: "https://food-cart-app-js.netlify.app/",
   },
   {
-    id: 2,
+    id: 3,
     title: "Color Scheme Switcher",
     description:
       "A simple and interactive web app that lets users change the background color with a single click. Built using HTML, CSS, and JavaScript, it demonstrates DOM manipulation, event handling, and smooth UI transitions for a responsive user experience.",
@@ -196,7 +200,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     title: "To-Do List Web App",
     description:
       "A distraction-free task manager built with vanilla JS — no frameworks, just clean logic and smooth UX.",
@@ -215,7 +219,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "Responsive Navbar",
     description:
       "A responsive navigation bar built with HTML, CSS, and JavaScript. It adapts seamlessly to different screen sizes, providing an intuitive user experience across devices.",
