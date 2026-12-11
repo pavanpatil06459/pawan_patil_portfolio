@@ -25,6 +25,8 @@ import netlifyLogo from "./assets/tech_logo/netlify.png";
 import vercelLogo from "./assets/tech_logo/vercel.png";
 import NPMlogo from "./assets/tech_logo/NPMlogo.png";
 import Render from "./assets/tech_logo/Render.png"
+import ChatGPT from "./assets/tech_logo/ChatGPT.png"
+
 
 
 
@@ -83,6 +85,16 @@ export const SkillsInfo = [
       { name: "Firebase", logo: firebaseLogo },
       { name: "npm", logo: NPMlogo },
       { name: "Render", logo: Render },
+    ],
+  },
+   {
+    title: "AI Tools",
+    skills: [
+      { name: "ChatGPT", logo: ChatGPT },
+      { name: "Google Gemini", logo: githubLogo },
+      { name: "GitHub Copilot", logo: vscodeLogo },
+      { name: "Microsoft Copilot", logo: postmanLogo },
+      { name: "Cursor AI", logo: vercelLogo },
     ],
   },
 ];
