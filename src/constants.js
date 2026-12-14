@@ -34,6 +34,7 @@ import googleGeminiLogo from "./assets/tech_logo/googlegemini.png";
 import githubCopilotLogo from "./assets/tech_logo/githubcopilot.png";
 import microsoftCopilotLogo from "./assets/tech_logo/microsoftcopilot.png";
 import cursorLogo from "./assets/tech_logo/cursor.png";
+import AppWrite from "./assets/tech_logo/appwrite.png"
 
 // Education Section Logo's
 
@@ -42,6 +43,7 @@ import jayyogeshlogo from "./assets/education_logo/jayyogesh.png";
 
 // Project Section Logo's
 import techspacelogo from "./assets/workLogo/techSpacelogo.png";
+import moviemint from "./assets/workLogo/moviemint.png"
 import foodielogo from "./assets/workLogo/foodielogo.png";
 import colorschemalogo from "./assets/workLogo/colorschemalogo.png";
 import todologo from "./assets/workLogo/todologo.png";
@@ -89,6 +91,7 @@ export const SkillsInfo = [
       { name: "Firebase", logo: firebaseLogo },
       { name: "npm", logo: NPMlogo },
       { name: "Render", logo: Render },
+      { name: "AppWrite", logo: AppWrite },
     ],
   },
   {
@@ -165,6 +168,24 @@ export const projects = [
   },
   {
     id: 2,
+    title: "MovieMintNine: search movies and see what's trending!",
+    description:
+      "A responsive movie search app with debounced search and top 5 trending movies, using the TMDB API for movie data and Appwrite to track searches.",
+    image: moviemint,
+    tags: [
+      "React.js",
+      "Vite",
+      "Tailwind CSS",
+      "Appwrite",
+      "TMDB API (REST)",
+      "HTML5",
+      "CSS3",
+    ],
+    github: "https://github.com/pavanpatil06459/movie-app",
+    webapp: "https://movie-mint-nine.vercel.app/",
+  },
+  {
+    id: 3,
     title: "Food Delivery Cart Web App",
     description:
       "A responsive food ordering web app built with HTML, CSS, and JavaScript. Users can browse items, manage cart, and see real-time price updates.",
@@ -181,7 +202,7 @@ export const projects = [
     webapp: "https://food-cart-app-js.netlify.app/",
   },
   {
-    id: 3,
+    id: 4,
     title: "Color Scheme Switcher",
     description:
       "A simple and interactive web app that lets users change the background color with a single click. Built using HTML, CSS, and JavaScript, it demonstrates DOM manipulation, event handling, and smooth UI transitions for a responsive user experience.",
@@ -200,7 +221,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     title: "To-Do List Web App",
     description:
       "A distraction-free task manager built with vanilla JS — no frameworks, just clean logic and smooth UX.",
@@ -219,7 +240,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "Responsive Navbar",
     description:
       "A responsive navigation bar built with HTML, CSS, and JavaScript. It adapts seamlessly to different screen sizes, providing an intuitive user experience across devices.",
