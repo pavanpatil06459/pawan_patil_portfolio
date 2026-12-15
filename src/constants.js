@@ -132,26 +132,34 @@ export const education = [
 
 export const projects = [
    {
-    id: 1,
-    title: "TechSpace — Tech E-Commerce Web App",
+    id: 0,
+    title: "TaskForge – Full-Stack Task Management Application",
     description:
-      "A modern and fully responsive Tech E-Commerce Web Application built using React, Firebase, and Tailwind CSS. This project delivers a smooth shopping experience where users can explore products, manage their cart, and interact with a dynamic, real-time interface.",
+      "A responsive full-stack task management application featuring secure JWT authentication, protected routes, and complete CRUD operations. Built with React.js, Tailwind CSS, Node.js, Express.js, and MongoDB. Includes task priority management (Low, Medium, High), user-specific task handling, and persistent light/dark theme preferences. Backend and frontend deployed on Render.",
     image: techspacelogo1,
     images: [techspacelogo1, techspacelogo2, techspacelogo3],
     tags: [
-      "React (Vite)",
-      "React Router",
-      "Firebase Authentication & Firestore",
-      "JavaScript (ES6+)",
-      "HTML5",
-      "CSS3",
+       "React.js",
+    "JavaScript (ES6+)",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Mongoose",
+    "REST APIs",
+    "JWT Authentication",
+    "Protected Routes",
+    "React Router",
+    "CRUD Operations",
+    "Git & GitHub",
+    "Render"
     ],
     github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
     webapp: "https://tech-ecommerce-51939.web.app/",
   },
 
   {
-    id: 0,
+    id: 1,
     title: "TaskForge – Full-Stack Todo Management Application",
     description:
       "A responsive full-stack Todo application with secure JWT authentication and protected routes. Built with React, Tailwind CSS, Node.js, Express.js, and MongoDB, featuring full CRUD task management, per-user light/dark theme persistence, and deployment on Render.",
