@@ -42,13 +42,16 @@ import pratapcollagelogo from "./assets/education_logo/pratapcollage.jpg";
 import jayyogeshlogo from "./assets/education_logo/jayyogesh.png";
 
 // Project Section Logo's
-import techspacelogo from "./assets/workLogo/techSpacelogo.png";
+import techspacelogo1 from "./assets/workLogo/techSpaceimage1.png";
 import moviemint from "./assets/workLogo/moviemint.png"
 import foodielogo from "./assets/workLogo/foodielogo.png";
 import colorschemalogo from "./assets/workLogo/colorschemalogo.png";
 import todologo from "./assets/workLogo/todologo.png";
 import responsivesitelogo from "./assets/workLogo/responsivesitelogo.png";
-import TaskForgeFullStack from "./assets/workLogo/TaskForgeFullStack.png"
+import TaskForgeFullStack from "./assets/workLogo/TaskForgeFullStack.png";
+import techspacelogo2 from "./assets/workLogo/techspaceimage2.png";
+import techspacelogo3 from "./assets/workLogo/techsapceimage3.png";
+
 
 export const SkillsInfo = [
   {
@@ -128,6 +131,25 @@ export const education = [
 ];
 
 export const projects = [
+   {
+    id: 1,
+    title: "TechSpace — Tech E-Commerce Web App",
+    description:
+      "A modern and fully responsive Tech E-Commerce Web Application built using React, Firebase, and Tailwind CSS. This project delivers a smooth shopping experience where users can explore products, manage their cart, and interact with a dynamic, real-time interface.",
+    image: techspacelogo1,
+    images: [techspacelogo1, techspacelogo2, techspacelogo3],
+    tags: [
+      "React (Vite)",
+      "React Router",
+      "Firebase Authentication & Firestore",
+      "JavaScript (ES6+)",
+      "HTML5",
+      "CSS3",
+    ],
+    github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
+    webapp: "https://tech-ecommerce-51939.web.app/",
+  },
+
   {
     id: 0,
     title: "TaskForge – Full-Stack Todo Management Application",
@@ -149,23 +171,7 @@ export const projects = [
     github: "https://github.com/pavanpatil06459/TaskForge",
     webapp: "https://taskforge-frontend-jyqq.onrender.com/",
   },
-  {
-    id: 1,
-    title: "TechSpace — Tech E-Commerce Web App",
-    description:
-      "A modern and fully responsive Tech E-Commerce Web Application built using React, Firebase, and Tailwind CSS. This project delivers a smooth shopping experience where users can explore products, manage their cart, and interact with a dynamic, real-time interface.",
-    image: techspacelogo,
-    tags: [
-      "React (Vite)",
-      "React Router",
-      "Firebase Authentication & Firestore",
-      "JavaScript (ES6+)",
-      "HTML5",
-      "CSS3",
-    ],
-    github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
-    webapp: "https://tech-ecommerce-51939.web.app/",
-  },
+ 
   {
     id: 2,
     title: "MovieMintNine: search movies and see what's trending!",
