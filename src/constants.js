@@ -135,9 +135,37 @@ export const projects = [
     id: 0,
     title: "TaskForge – Full-Stack Task Management Application",
     description:
-      "A responsive full-stack task management application featuring secure JWT authentication, protected routes, and complete CRUD operations. Built with React.js, Tailwind CSS, Node.js, Express.js, and MongoDB. Includes task priority management (Low, Medium, High), user-specific task handling, and persistent light/dark theme preferences. Backend and frontend deployed on Render.",
+      "A responsive full-stack e-commerce application built with React.js, Node.js, Express.js, Firebase, and Tailwind CSS. Features Firebase Email/Password Authentication, protected routes, product browsing, and a dynamic shopping cart with add, remove, and quantity management. Integrated Firestore for user-specific cart synchronization and Razorpay Checkout with backend order creation and payment verification APIs. Deployed frontend on Firebase Hosting and backend on Render.",
     image: techspacelogo1,
     images: [techspacelogo1, techspacelogo2, techspacelogo3],
+    tags: [
+        "React.js",
+    "JavaScript (ES6+)",
+    "Vite",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "REST APIs",
+    "Firebase Authentication",
+    "Cloud Firestore",
+    "Firebase Admin SDK",
+    "Razorpay Integration",
+    "JWT / Token Verification",
+    "React Router",
+    "Git & GitHub",
+    "Firebase Hosting",
+    "Render"
+    ],
+    github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
+    webapp: "https://tech-ecommerce-51939.web.app/",
+  },
+
+  {
+    id: 1,
+    title: "TaskForge – Full-Stack Todo Management Application",
+    description:
+      "A responsive full-stack Todo application with secure JWT authentication and protected routes. Built with React, Tailwind CSS, Node.js, Express.js, and MongoDB, featuring full CRUD task management, per-user light/dark theme persistence, and deployment on Render.",
+    image: TaskForgeFullStack,
     tags: [
        "React.js",
     "JavaScript (ES6+)",
@@ -153,28 +181,6 @@ export const projects = [
     "CRUD Operations",
     "Git & GitHub",
     "Render"
-    ],
-    github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
-    webapp: "https://tech-ecommerce-51939.web.app/",
-  },
-
-  {
-    id: 1,
-    title: "TaskForge – Full-Stack Todo Management Application",
-    description:
-      "A responsive full-stack Todo application with secure JWT authentication and protected routes. Built with React, Tailwind CSS, Node.js, Express.js, and MongoDB, featuring full CRUD task management, per-user light/dark theme persistence, and deployment on Render.",
-    image: TaskForgeFullStack,
-    tags: [
-      "React (Vite)",
-      "JavaScript",
-      "Tailwind CSS",
-      "Node.js",
-      "Express.js",
-      "MongoDB",
-      "Mongoose",
-      "JWT",
-      "React Router",
-      "Render"
     ],
     github: "https://github.com/pavanpatil06459/TaskForge",
     webapp: "https://taskforge-frontend-jyqq.onrender.com/",
