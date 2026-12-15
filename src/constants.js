@@ -133,7 +133,7 @@ export const education = [
 export const projects = [
    {
     id: 0,
-    title: "TaskForge – Full-Stack Task Management Application",
+    title: "TechSpace – Full-Stack E-Commerce Web Application",
     description:
       "A responsive full-stack e-commerce application built with React.js, Node.js, Express.js, Firebase, and Tailwind CSS. Features Firebase Email/Password Authentication, protected routes, product browsing, and a dynamic shopping cart with add, remove, and quantity management. Integrated Firestore for user-specific cart synchronization and Razorpay Checkout with backend order creation and payment verification APIs. Deployed frontend on Firebase Hosting and backend on Render.",
     image: techspacelogo1,
