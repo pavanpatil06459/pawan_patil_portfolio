@@ -51,6 +51,11 @@ import responsivesitelogo from "./assets/workLogo/responsivesitelogo.png";
 import TaskForgeFullStack from "./assets/workLogo/TaskForgeFullStack.png";
 import techspacelogo2 from "./assets/workLogo/techspaceimage2.png";
 import techspacelogo3 from "./assets/workLogo/techsapceimage3.png";
+import banklogo from "./assets/workLogo/banklogo.png"
+import banklogo1 from "./assets/workLogo/banklogo1.png"
+import banklogo2 from "./assets/workLogo/banklogo2.png"
+import banklogo3 from "./assets/workLogo/banklogo3.png"
+import banklogo4 from "./assets/workLogo/banklogo4.png"
 
 
 export const SkillsInfo = [
@@ -131,30 +136,27 @@ export const education = [
 ];
 
 export const projects = [
-   {
+
+  {
     id: 0,
-    title: "TechSpace – Full-Stack E-Commerce Web Application",
+    title: "KoraVault – Bank Transaction System",
     description:
-      "A responsive full-stack e-commerce application built with React.js, Node.js, Express.js, Firebase, and Tailwind CSS. Features Firebase Email/Password Authentication, protected routes, product browsing, and a dynamic shopping cart with add, remove, and quantity management. Integrated Firestore for user-specific cart synchronization and Razorpay Checkout with backend order creation and payment verification APIs. Deployed frontend on Firebase Hosting and backend on Render.",
-    image: techspacelogo1,
-    images: [techspacelogo1, techspacelogo2, techspacelogo3],
+      "Developed a full-stack banking application featuring secure authentication, account management, deposits, withdrawals, fund transfers, and transaction history. Implemented JWT authentication with refresh-token rotation, OTP-based password recovery, immutable transaction ledgers, and secure REST APIs. Includes a responsive dashboard with interactive charts and dark/light themes.",
+    image: banklogo,
+    images: [banklogo1, banklogo2, banklogo3, banklogo4],
     tags: [
-        "React.js",
-    "JavaScript (ES6+)",
-    "Vite",
-    "Tailwind CSS",
-    "Node.js",
-    "Express.js",
-    "REST APIs",
-    "Firebase Authentication",
-    "Cloud Firestore",
-    "Firebase Admin SDK",
-    "Razorpay Integration",
-    "JWT / Token Verification",
-    "React Router",
-    "Git & GitHub",
-    "Firebase Hosting",
-    "Render"
+      "React 19",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "JWT",
+      "Tailwind CSS",
+      "Axios",
+      "Framer Motion",
+      "Recharts",
+      "Twilio",
+      "Nodemailer"
     ],
     github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
     webapp: "https://tech-ecommerce-51939.web.app/",
@@ -162,32 +164,61 @@ export const projects = [
 
   {
     id: 1,
+    title: "TechSpace – Full-Stack E-Commerce Web Application",
+    description:
+      "A responsive full-stack e-commerce application built with React.js, Node.js, Express.js, Firebase, and Tailwind CSS. Features Firebase Email/Password Authentication, protected routes, product browsing, and a dynamic shopping cart with add, remove, and quantity management. Integrated Firestore for user-specific cart synchronization and Razorpay Checkout with backend order creation and payment verification APIs. Deployed frontend on Firebase Hosting and backend on Render.",
+    image: techspacelogo1,
+    images: [techspacelogo1, techspacelogo2, techspacelogo3],
+    tags: [
+      "React.js",
+      "JavaScript (ES6+)",
+      "Vite",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Firebase Authentication",
+      "Cloud Firestore",
+      "Firebase Admin SDK",
+      "Razorpay Integration",
+      "JWT / Token Verification",
+      "React Router",
+      "Git & GitHub",
+      "Firebase Hosting",
+      "Render"
+    ],
+    github: "https://github.com/pavanpatil06459/Tech-Ecommerce",
+    webapp: "https://tech-ecommerce-51939.web.app/",
+  },
+
+  {
+    id: 2,
     title: "TaskForge – Full-Stack Todo Management Application",
     description:
       "A responsive full-stack Todo application with secure JWT authentication and protected routes. Built with React, Tailwind CSS, Node.js, Express.js, and MongoDB, featuring full CRUD task management, per-user light/dark theme persistence, and deployment on Render.",
     image: TaskForgeFullStack,
     tags: [
-       "React.js",
-    "JavaScript (ES6+)",
-    "Tailwind CSS",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "Mongoose",
-    "REST APIs",
-    "JWT Authentication",
-    "Protected Routes",
-    "React Router",
-    "CRUD Operations",
-    "Git & GitHub",
-    "Render"
+      "React.js",
+      "JavaScript (ES6+)",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Mongoose",
+      "REST APIs",
+      "JWT Authentication",
+      "Protected Routes",
+      "React Router",
+      "CRUD Operations",
+      "Git & GitHub",
+      "Render"
     ],
     github: "https://github.com/pavanpatil06459/TaskForge",
     webapp: "https://taskforge-frontend-jyqq.onrender.com/",
   },
- 
+
   {
-    id: 2,
+    id: 3,
     title: "MovieMintNine: search movies and see what's trending!",
     description:
       "A responsive movie search app with debounced search and top 5 trending movies, using the TMDB API for movie data and Appwrite to track searches.",
@@ -205,7 +236,7 @@ export const projects = [
     webapp: "https://movie-mint-nine.vercel.app/",
   },
   {
-    id: 3,
+    id: 4,
     title: "Food Delivery Cart Web App",
     description:
       "A responsive food ordering web app built with HTML, CSS, and JavaScript. Users can browse items, manage cart, and see real-time price updates.",
@@ -222,7 +253,7 @@ export const projects = [
     webapp: "https://food-cart-app-js.netlify.app/",
   },
   {
-    id: 4,
+    id: 5,
     title: "Color Scheme Switcher",
     description:
       "A simple and interactive web app that lets users change the background color with a single click. Built using HTML, CSS, and JavaScript, it demonstrates DOM manipulation, event handling, and smooth UI transitions for a responsive user experience.",
@@ -241,7 +272,7 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "To-Do List Web App",
     description:
       "A distraction-free task manager built with vanilla JS — no frameworks, just clean logic and smooth UX.",
@@ -260,7 +291,7 @@ export const projects = [
   },
 
   {
-    id: 6,
+    id: 7,
     title: "Responsive Navbar",
     description:
       "A responsive navigation bar built with HTML, CSS, and JavaScript. It adapts seamlessly to different screen sizes, providing an intuitive user experience across devices.",
